@@ -12,7 +12,7 @@ A benchmark for measuring whether LLMs augment human intelligence or replace it.
 
 Operationalizes findings from Zana Buçinca (Harvard SEAS), Max Schemmer (KIT), Krzysztof Gajos (Harvard SEAS), Daron Acemoglu (MIT), and Ethan Mollick (Wharton).
 
-> **Status (October 2026).** Data collection complete: 7 open-weight models from 6 families and 2 frontier assistants, 3-judge LLM panel, validated against blind human annotators. The paper is under peer review. The figures below follow its current version; the [SSRN preprint](https://ssrn.com/abstract=6773038) is an earlier version and some figures differ.
+> **Status (December 2026).** Data collection complete: 7 open-weight models from 6 families and 2 frontier assistants, 3-judge LLM panel, validated against blind human annotators. A revised paper is in preparation. The figures below follow the latest analysis; the [SSRN preprint](https://ssrn.com/abstract=6773038) is an earlier version and some figures differ.
 
 > **Related project.** [TAOS](https://taoshq.com): the personalized augmentation layer this benchmark evaluates.
 
@@ -193,7 +193,7 @@ pro-worker-benchmark/
 ├── dashboard.py                    # Streamlit visualization
 ├── analysis_output/                # CSVs: PWI, deltas, CIs, effect sizes
 ├── results/                        # Raw per-run JSON results (generated locally when you run the benchmark; the released v2.0 set lives on HuggingFace, not in this repo)
-├── paper/                          # Earlier paper source and figures (May 2026); see the SSRN preprint for the current version
+├── paper/                          # Earlier paper source and figures (May 2026)
 ├── pilot/                          # Human and cross-family judge validation pilots
 ├── tests/                          # Construct validity and sensitivity tests
 └── docs/                           # Quality standard, validation protocol, cost model
